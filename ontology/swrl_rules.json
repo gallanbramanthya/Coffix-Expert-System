@@ -1,0 +1,314 @@
+[
+    {
+        "rule": "R035",
+        "gejala": "Akar_busuk",
+        "nama": "Kanker_Belah",
+        "skor": "0.8"
+    },
+    {
+        "rule": "R007",
+        "gejala": "Daun_layu",
+        "nama": "Penggerek_Batang_Merah",
+        "skor": "0.2"
+    },
+    {
+        "rule": "R036",
+        "gejala": "Daun_menguning",
+        "nama": "Kanker_Belah",
+        "skor": "0.2"
+    },
+    {
+        "rule": "R016",
+        "gejala": "Daun_menguning",
+        "nama": "Kutu_Hijau",
+        "skor": "0.2"
+    },
+    {
+        "rule": "R052",
+        "gejala": "Daun_menguning",
+        "nama": "Nematoda_Akar",
+        "skor": "0.2"
+    },
+    {
+        "rule": "R042",
+        "gejala": "Daun_rontok",
+        "nama": "Jamur_Akar",
+        "skor": "0.2"
+    },
+    {
+        "rule": "R038",
+        "gejala": "Daun_rontok",
+        "nama": "Kanker_Belah",
+        "skor": "0.2"
+    },
+    {
+        "rule": "R025",
+        "gejala": "Daun_rontok",
+        "nama": "Karat_Daun",
+        "skor": "0.2"
+    },
+    {
+        "rule": "R008",
+        "gejala": "Batang_mengering",
+        "nama": "Penggerek_Batang_Merah",
+        "skor": "0.2"
+    },
+    {
+        "rule": "R045",
+        "gejala": "Daun_rontok",
+        "nama": "Mati_Pucuk",
+        "skor": "0.2"
+    },
+    {
+        "rule": "R030",
+        "gejala": "Hifa_putih",
+        "nama": "Jamur_Upas",
+        "skor": "0.8"
+    },
+    {
+        "rule": "R044",
+        "gejala": "Jalur_cokelat_pada_kayu",
+        "nama": "Mati_Pucuk",
+        "skor": "0.8"
+    },
+    {
+        "rule": "R031",
+        "gejala": "Kerak_merah_di_bawah_cabang",
+        "nama": "Jamur_Upas",
+        "skor": "1.0"
+    },
+    {
+        "rule": "R003",
+        "gejala": "Kotoran_di_lubang_gerekan",
+        "nama": "Penggerek_Buah_Kopi",
+        "skor": "0.4"
+    },
+    {
+        "rule": "R005",
+        "gejala": "Kotoran_serangga_di_dalam_batang",
+        "nama": "Penggerek_Batang_Merah",
+        "skor": "0.8"
+    },
+    {
+        "rule": "R028",
+        "gejala": "Kulit_buah_berwarna_coklat_dan_mengeras",
+        "nama": "Bercak_Daun",
+        "skor": "0.8"
+    },
+    {
+        "rule": "R029",
+        "gejala": "Kulit_buah_sulit_dikupas",
+        "nama": "Bercak_Daun",
+        "skor": "0.4"
+    },
+    {
+        "rule": "R022",
+        "gejala": "Lapisan_lilin_putih_di_bunga_atau_buah_kopi",
+        "nama": "Kutu_Putih",
+        "skor": "0.6"
+    },
+    {
+        "rule": "R010",
+        "gejala": "Lubang_di_dalam_ranting",
+        "nama": "Penggerek_Cabang_dan_Ranting",
+        "skor": "1.0"
+    },
+    {
+        "rule": "R009",
+        "gejala": "Batas_tegas_antara_batang_kering_dan_segar",
+        "nama": "Penggerek_Cabang_dan_Ranting",
+        "skor": "0.8"
+    },
+    {
+        "rule": "R001",
+        "gejala": "Lubang_gerekan_ujung_buah",
+        "nama": "Penggerek_Buah_Kopi",
+        "skor": "0.8"
+    },
+    {
+        "rule": "R048",
+        "gejala": "Miselium_putih_di_sekitar_pangkal",
+        "nama": "Rebah_Batang",
+        "skor": "0.6"
+    },
+    {
+        "rule": "R020",
+        "gejala": "Organisme_di_kumpulan_bunga_dan_buah_kopi",
+        "nama": "Kutu_Putih",
+        "skor": "1.0"
+    },
+    {
+        "rule": "R013",
+        "gejala": "Organisme_oval_hijau_pada_tanaman",
+        "nama": "Kutu_Hijau",
+        "skor": "1.0"
+    },
+    {
+        "rule": "R046",
+        "gejala": "Pangkal_batang_busuk",
+        "nama": "Rebah_Batang",
+        "skor": "0.8"
+    },
+    {
+        "rule": "R047",
+        "gejala": "Pangkal_batang_mengering_berlekuk",
+        "nama": "Rebah_Batang",
+        "skor": "1.0"
+    },
+    {
+        "rule": "R033",
+        "gejala": "Ranting_layu",
+        "nama": "Jamur_Upas",
+        "skor": "0.2"
+    },
+    {
+        "rule": "R015",
+        "gejala": "Semut_rangrang_atau_hitam_di_daun",
+        "nama": "Kutu_Hijau",
+        "skor": "0.4"
+    },
+    {
+        "rule": "R006",
+        "gejala": "Serbuk_gerekan_di_bawah_pohon",
+        "nama": "Penggerek_Batang_Merah",
+        "skor": "0.8"
+    },
+    {
+        "rule": "R023",
+        "gejala": "Serbuk_kuning_di_bawah_daun",
+        "nama": "Karat_Daun",
+        "skor": "1.0"
+    },
+    {
+        "rule": "R027",
+        "gejala": "Bercak_coklat_dengan_cincin_kuning_di_daun",
+        "nama": "Bercak_Daun",
+        "skor": "1.0"
+    },
+    {
+        "rule": "R014",
+        "gejala": "Tanaman_ditumbuhi_jamur_embun_jelaga",
+        "nama": "Kutu_Hijau",
+        "skor": "0.4"
+    },
+    {
+        "rule": "R017",
+        "gejala": "Tanaman_ditumbuhi_lapisan_lilin_putih",
+        "nama": "Wereng_Pucuk",
+        "skor": "0.8"
+    },
+    {
+        "rule": "R051",
+        "gejala": "Tanaman_kerdil",
+        "nama": "Nematoda_Akar",
+        "skor": "0.4"
+    },
+    {
+        "rule": "R050",
+        "gejala": "Tanaman_mati",
+        "nama": "Nematoda_Akar",
+        "skor": "0.6"
+    },
+    {
+        "rule": "R039",
+        "gejala": "Tanaman_mati_dalam_1_bulan",
+        "nama": "Jamur_Akar",
+        "skor": "0.8"
+    },
+    {
+        "rule": "R011",
+        "gejala": "Tanaman_mengering",
+        "nama": "Penggerek_Cabang_dan_Ranting",
+        "skor": "0.4"
+    },
+    {
+        "rule": "R002",
+        "gejala": "Terdapat_organisme_PBKo_di_dalam_buah",
+        "nama": "Penggerek_Buah_Kopi",
+        "skor": "1.0"
+    },
+    {
+        "rule": "R018",
+        "gejala": "Terlihat_organisme_putih_kehijauan",
+        "nama": "Wereng_Pucuk",
+        "skor": "1.0"
+    },
+    {
+        "rule": "R019",
+        "gejala": "Tunas_malformasi",
+        "nama": "Wereng_Pucuk",
+        "skor": "0.4"
+    },
+    {
+        "rule": "R043",
+        "gejala": "Ujung_batang_mati",
+        "nama": "Mati_Pucuk",
+        "skor": "1.0"
+    },
+    {
+        "rule": "R024",
+        "gejala": "Bercak_kuning_pucat",
+        "nama": "Karat_Daun",
+        "skor": "0.8"
+    },
+    {
+        "rule": "R026",
+        "gejala": "Bercak_mengering",
+        "nama": "Karat_Daun",
+        "skor": "0.4"
+    },
+    {
+        "rule": "R004",
+        "gejala": "Biji_buah_berlubang_dan_menghitam",
+        "nama": "Penggerek_Buah_Kopi",
+        "skor": "0.4"
+    },
+    {
+        "rule": "R021",
+        "gejala": "Buah_keriput_atau_kerdil",
+        "nama": "Kutu_Putih",
+        "skor": "0.8"
+    },
+    {
+        "rule": "R032",
+        "gejala": "Cabang_layu",
+        "nama": "Jamur_Upas",
+        "skor": "0.4"
+    },
+    {
+        "rule": "R034",
+        "gejala": "Celah_memanjang_pada_pangkal_batang",
+        "nama": "Kanker_Belah",
+        "skor": "1.0"
+    },
+    {
+        "rule": "R012",
+        "gejala": "Daun_bibit_kopi_mengering",
+        "nama": "Penggerek_Cabang_dan_Ranting",
+        "skor": "0.2"
+    },
+    {
+        "rule": "R049",
+        "gejala": "Akar_serabut_rusak",
+        "nama": "Nematoda_Akar",
+        "skor": "1.0"
+    },
+    {
+        "rule": "R041",
+        "gejala": "Daun_kering",
+        "nama": "Jamur_Akar",
+        "skor": "0.2"
+    },
+    {
+        "rule": "R040",
+        "gejala": "Daun_layu",
+        "nama": "Jamur_Akar",
+        "skor": "0.2"
+    },
+    {
+        "rule": "R037",
+        "gejala": "Daun_layu",
+        "nama": "Kanker_Belah",
+        "skor": "0.2"
+    }
+]

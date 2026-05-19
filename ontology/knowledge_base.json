@@ -1,0 +1,484 @@
+{
+    "Nematoda_Akar": {
+        "nama_penyakit": "Nematoda Akar",
+        "pengendalian": [
+            {
+                "nama": "Bakteri Endofit",
+                "deskripsi": "Bakteri yang hidup di dalam jaringan internal tanaman tanpa merusak inang. Bekerja dengan memproduksi enzim untuk merusak sel nematoda serta memicu induksi ketahanan sistemik agar tanaman lebih kuat terhadap serangan.",
+                "langkah": "1. Lakukan perendaman benih atau penyiraman bibit dengan suspensi bakteri untuk memastikan kolonisasi awal pada akar. \n2. Aplikasikan ulang melalui penyiraman di sekitar perakaran saat kondisi tanah lembap. \n3. Batasi penggunaan pestisida kimia sistemik yang dapat mengganggu populasi bakteri."
+            },
+            {
+                "nama": "Ekstrak biji atau daun mimba",
+                "deskripsi": "Pestisida organik yang mengandung senyawa aktif Azadirachtin. Bekerja sebagai penghambat makan (antifeedant), penolak (repellent), dan pengganggu hormon pertumbuhan (IGR) yang efektif menekan populasi kutu dan ulat tanpa merusak lingkungan.",
+                "langkah": "1. Haluskan biji atau daun mimba kering dan rendam dalam air selama 24 jam dengan dosis sesuai kebutuhan. \n2. Saring larutan hingga bersih dan tambahkan sedikit sabun cair sebagai perekat alami. \n3. Semprotkan larutan secara merata pada bagian tanaman yang terserang, terutama pada sore hari untuk menghindari penguapan senyawa aktif."
+            },
+            {
+                "nama": "Jamur Paecilomyces lilacinus",
+                "deskripsi": "Jamur parasit tanah yang menyerang fase telur dan induk betina nematoda. Jamur ini menggunakan enzim hidrolitik untuk menembus cangkang telur dan menghancurkan embrio di dalamnya sebelum sempat menetas.",
+                "langkah": "1. Campurkan agens hayati ini dengan pupuk organik di zona perakaran sebagai media tumbuh jamur. \n2. Jaga kelembapan tanah agar tetap optimal untuk mendukung perkecambahan spora jamur di dalam tanah. \n3. Hindari penggunaan fungisida tanah secara bersamaan di area aplikasi jamur."
+            },
+            {
+                "nama": "Menanam klon tahan seperti BP 308 sebagai batang bawah.",
+                "deskripsi": "Penggunaan batang bawah klon BP 308 yang memiliki ketahanan genetik alami terhadap nematoda akar guna melindungi fondasi perakaran tanaman.",
+                "langkah": "1. Siapkan bibit batang bawah klon BP 308 yang sehat. \n2. Lakukan penyambungan (grafting) dengan klon batang atas produktif. \n3. Pastikan pertautan batang sempurna sebelum dipindah ke lahan."
+            }
+        ],
+        "gejala": [
+            "Akar_serabut_rusak",
+            "Daun_menguning",
+            "Tanaman_kerdil",
+            "Tanaman_mati"
+        ]
+    },
+    "Karat_Daun": {
+        "nama_penyakit": "Karat Daun",
+        "pengendalian": [
+            {
+                "nama": "Fungisida Triadimefon sistemik",
+                "deskripsi": "Fungisida sistemik golongan triazol yang sangat spesifik dan ampuh untuk menyembuhkan penyakit Karat Daun Kopi.",
+                "langkah": "1. Larutkan fungisida triadimefon (0,5 - 1 ml/liter air).\n2. Semprotkan pada daun yang bergejala karat (serbuk oranye).\n3. Gunakan secara bergantian dengan fungisida kontak agar jamur tidak resisten (kebal)."
+            },
+            {
+                "nama": "Menanam varietas tahan S 795 USDA 762 Komasti dan AS2K",
+                "deskripsi": "Penggunaan varietas kopi arabika/robusta yang memiliki ketahanan genetis terhadap penyakit Karat Daun (Hemileia vastatrix).",
+                "langkah": "1. Dapatkan benih/bibit bersertifikat dari puslitkoka atau dinas pertanian.\n2. Lakukan penyambungan (grafting) batang atas varietas tahan pada batang bawah yang kuat (jika perlu).\n3. Tanam dengan jarak tanam yang sesuai anjuran."
+            },
+            {
+                "nama": "Pemangkasan rutin",
+                "deskripsi": "Membuang cabang yang tidak produktif (cabang cacing, cabang balik, wiwilan) untuk mengurangi kelembaban dan tempat persembunyian hama.",
+                "langkah": "1. Lakukan pangkas lepas panen dan pangkas pemeliharaan.\n2. Buang tunas air (wiwilan) yang tumbuh di batang utama.\n3. Atur bentuk tajuk agar sinar matahari bisa menembus ke bagian dalam pohon."
+            },
+            {
+                "nama": "Pengaturan naungan",
+                "deskripsi": "Manajemen pohon pelindung untuk menciptakan mikroklimat yang ideal bagi kopi tetapi tidak ideal bagi jamur atau hama.",
+                "langkah": "1. Tanam pohon penaung tetap (Lamtoro/Sengon).\n2. Pangkas penaung jika tajuk kopi sudah saling menutupi atau saat curah hujan tinggi.\n3. Pertahankan intensitas penyinaran 50-70%."
+            }
+        ],
+        "gejala": [
+            "Bercak_kuning_pucat",
+            "Bercak_mengering",
+            "Daun_rontok",
+            "Serbuk_kuning_di_bawah_daun"
+        ]
+    },
+    "Jamur_Upas": {
+        "nama_penyakit": "Jamur Upas",
+        "pengendalian": [
+            {
+                "nama": "Mengolesi ranting dengan fungisida tembaga",
+                "deskripsi": "Melapisi ranting yang terserang Jamur Upas (Corticium salmonicolor) dengan fungisida tembaga untuk mematikan miselium jamur.",
+                "langkah": "1. Potong ranting yang sudah mati total.\n2. Untuk ranting yang masih bisa selamat, gosok lapisan jamur upas (kerak merah muda).\n3. Oleskan larutan fungisida tembaga 5% pada bagian tersebut."
+            },
+            {
+                "nama": "Pemangkasan rutin",
+                "deskripsi": "Membuang cabang yang tidak produktif (cabang cacing, cabang balik, wiwilan) untuk mengurangi kelembaban dan tempat persembunyian hama.",
+                "langkah": "1. Lakukan pangkas lepas panen dan pangkas pemeliharaan.\n2. Buang tunas air (wiwilan) yang tumbuh di batang utama.\n3. Atur bentuk tajuk agar sinar matahari bisa menembus ke bagian dalam pohon."
+            },
+            {
+                "nama": "Pemotongan dan pembakaran bagian terserang",
+                "deskripsi": "Sanitasi total dengan memotong bagian sakit dan segera membakarnya untuk memusnahkan sumber penyakit (spora jamur atau telur hama).",
+                "langkah": "1.Potong cabang/ranting yang terserang hama penggerek atau jamur upas.\n2. Kumpulkan di tempat lapang yang aman.\n3. Bakar hingga habis menjadi abu."
+            }
+        ],
+        "gejala": [
+            "Cabang_layu",
+            "Hifa_putih",
+            "Kerak_merah_di_bawah_cabang",
+            "Ranting_layu"
+        ]
+    },
+    "Kanker_Belah": {
+        "nama_penyakit": "Kanker Belah",
+        "pengendalian": [
+            {
+                "nama": "Membongkar dan membakar tanaman sakit",
+                "deskripsi": "Tindakan drastis mencabut tanaman kopi sampai ke akarnya. Biasanya dilakukan untuk penyakit menular berbahaya.",
+                "langkah": "1. Gali tanah di sekeliling akar tanaman sakit.\n2. Cabut pohon beserta akar-akarnya (tunggak) agar tidak ada sisa inokulum.\n3. Bakar tanaman tersebut di tempat terpisah.\n4. Taburkan belerang atau kapur pada lubang bekas tanaman sebelum ditanami kembali."
+            },
+            {
+                "nama": "Membuat drainase kebun yang baik",
+                "deskripsi": "Pengelolaan tata air kebun untuk mencegah tanah becek yang memicu busuk akar dan kanker batang.",
+                "langkah": "1. Buat parit rorak (galian) di antara barisan tanaman untuk menampung air hujan.\n2. Bersihkan saluran air alami dari sumbatan sampah/longsoran.\n3. Pastikan air hujan segera mengalir keluar dari area kebun."
+            },
+            {
+                "nama": "Mengolesi ranting dengan fungisida tembaga",
+                "deskripsi": "Melapisi ranting yang terserang Jamur Upas (Corticium salmonicolor) dengan fungisida tembaga untuk mematikan miselium jamur.",
+                "langkah": "1. Potong ranting yang sudah mati total.\n2. Untuk ranting yang masih bisa selamat, gosok lapisan jamur upas (kerak merah muda).\n3. Oleskan larutan fungisida tembaga 5% pada bagian tersebut."
+            },
+            {
+                "nama": "Tabur belerang",
+                "deskripsi": "Aplikasi belerang (sulfur) ke tanah untuk menurunkan pH dan menekan perkembangan jamur akar serta mematikan nematoda.",
+                "langkah": "1. Bersihkan gulma di sekitar pangkal batang.\n2. Taburkan bubuk belerang (50-100 gram per pohon) di area perakaran.\n3. Tutup tipis dengan tanah agar tidak menguap terkena matahari langsung."
+            }
+        ],
+        "gejala": [
+            "Akar_busuk",
+            "Celah_memanjang_pada_pangkal_batang",
+            "Daun_layu",
+            "Daun_menguning",
+            "Daun_rontok"
+        ]
+    },
+    "Jamur_Akar": {
+        "nama_penyakit": "Jamur Akar",
+        "pengendalian": [
+            {
+                "nama": "Membongkar dan membakar tanaman sakit",
+                "deskripsi": "Tindakan drastis mencabut tanaman kopi sampai ke akarnya. Biasanya dilakukan untuk penyakit menular berbahaya.",
+                "langkah": "1. Gali tanah di sekeliling akar tanaman sakit.\n2. Cabut pohon beserta akar-akarnya (tunggak) agar tidak ada sisa inokulum.\n3. Bakar tanaman tersebut di tempat terpisah.\n4. Taburkan belerang atau kapur pada lubang bekas tanaman sebelum ditanami kembali."
+            },
+            {
+                "nama": "Membuat parit isolasi 60 sampai 90 cm",
+                "deskripsi": "Teknik pemutusan jalur penularan penyakit tanah (terutama jamur akar) dengan menciptakan penghalang fisik. Parit ini berfungsi mencegah miselium jamur merambat melalui kontak akar antara tanaman yang sakit dengan tanaman yang sehat.",
+                "langkah": "1. Gali parit di sekeliling tanaman yang terinfeksi dengan kedalaman antara 60 hingga 90 cm. \n2. Pastikan parit dibuat cukup lebar untuk memisahkan zona perakaran secara total. \n3. Bersihkan dasar parit secara berkala agar tidak tertimbun tanah yang bisa menjadi jembatan bagi akar baru."
+            },
+            {
+                "nama": "Mengolesi ranting dengan fungisida tembaga",
+                "deskripsi": "Melapisi ranting yang terserang Jamur Upas (Corticium salmonicolor) dengan fungisida tembaga untuk mematikan miselium jamur.",
+                "langkah": "1. Potong ranting yang sudah mati total.\n2. Untuk ranting yang masih bisa selamat, gosok lapisan jamur upas (kerak merah muda).\n3. Oleskan larutan fungisida tembaga 5% pada bagian tersebut."
+            },
+            {
+                "nama": "Penggunaan kapur atau belerang",
+                "deskripsi": "Penggunaan bahan anorganik untuk menekan perkembangan patogen tanah (seperti jamur akar). Kapur berfungsi meningkatkan pH tanah agar tidak sesuai bagi jamur, sedangkan belerang memiliki sifat antijamur alami.",
+                "langkah": "1. Bersihkan area sekitar pangkal batang dari serasah atau sisa tanaman. \n2. Taburkan bubuk kapur pertanian (dolomit) atau belerang di area perakaran yang terinfeksi. \n3. Aduk sedikit dengan tanah permukaan agar bahan tercampur dengan baik."
+            }
+        ],
+        "gejala": [
+            "Daun_kering",
+            "Daun_layu",
+            "Daun_rontok",
+            "Tanaman_mati_dalam_1_bulan"
+        ]
+    },
+    "Mati_Pucuk": {
+        "nama_penyakit": "Mati Pucuk",
+        "pengendalian": [
+            {
+                "nama": "Pemotongan dan pembakaran bagian terserang",
+                "deskripsi": "Sanitasi total dengan memotong bagian sakit dan segera membakarnya untuk memusnahkan sumber penyakit (spora jamur atau telur hama).",
+                "langkah": "1.Potong cabang/ranting yang terserang hama penggerek atau jamur upas.\n2. Kumpulkan di tempat lapang yang aman.\n3. Bakar hingga habis menjadi abu."
+            },
+            {
+                "nama": "Perlakuan fungisida tembaga pada perbenihan",
+                "deskripsi": "Tindakan preventif menggunakan fungisida berbahan aktif tembaga (seperti tembaga oksiklorida atau hidroksida) untuk melindungi bibit kopi dari serangan penyakit jamur, seperti karat daun atau rebah semai.",
+                "langkah": "1. Siapkan larutan fungisida tembaga dengan konsentrasi rendah sesuai dosis untuk bibit. \n2. Semprotkan pada permukaan atas dan bawah daun bibit di persemaian secara periodik. \n3. Pastikan penyemprotan dilakukan secara merata sebelum bibit dipindahkan ke lahan utama."
+            }
+        ],
+        "gejala": [
+            "Daun_rontok",
+            "Jalur_cokelat_pada_kayu",
+            "Ujung_batang_mati"
+        ]
+    },
+    "Wereng_Pucuk": {
+        "nama_penyakit": "Wereng Pucuk",
+        "pengendalian": [
+            {
+                "nama": "Ektoparasitoid Epipyropidae",
+                "deskripsi": "Ngengat kecil yang larvanya hidup sebagai ektoparasit (menempel di luar tubuh) pada wereng, menghisap cairan tubuh inang hingga inang mati.",
+                "langkah": "1. Lakukan konservasi musuh alami dengan TIDAK menyemprotkan insektisida spektrum luas.\n2. Biarkan tanaman liar berbunga di sekitar kebun sebagai sumber nektar bagi ngengat dewasa.\n3. Jika menemukan wereng dengan larva menempel di punggungnya, jangan dibunuh/disemprot."
+            },
+            {
+                "nama": "Jamur Synnematium sp.",
+                "deskripsi": "Agen pengendali hayati spesifik yang menyerang hama Wereng. Hama yang terinfeksi akan tertutup hifa jamur berwarna abu-abu atau keputihan dan mati perlahan.",
+                "langkah": "1. Perbanyak isolat jamur pada media cair atau padat di laboratorium.\n2. Buat larutan suspensi spora dengan kerapatan sesuai anjuran.\n3. Semprotkan pada bagian tanaman yang menjadi sarang wereng.\n4. Ulangi aplikasi 2 minggu sekali jika populasi wereng masih di atas ambang batas ekonomi."
+            },
+            {
+                "nama": "Parasitoid Aphanomerus sp.",
+                "deskripsi": "Tawon parasitoid telur yang menyerang telur wereng atau hama pengisap lainnya, mencegah telur hama menetas menjadi nimfa perusak.",
+                "langkah": "1. Hindari penyemprotan insektisida kimia saat populasi parasitoid tinggi.\n2. Lakukan pelepasan imago (tawon dewasa) hasil perbanyakan lab di titik serangan wereng.\n3. Sediakan tanaman refugia (bunga-bungaan) di pinggir kebun."
+            },
+            {
+                "nama": "Penyemprotan air untuk mematikan nimfa",
+                "deskripsi": "Menyemprotkan air dengan tekanan tertentu untuk fisik merontokkan kutu-kutuan atau membersihkan lapisan jamur embun jelaga yang menghambat fotosintesis.",
+                "langkah": "1. Gunakan sprayer dengan nozzle yang tekanannya kuat.\n2. Arahkan semprotan ke balik daun tempat kutu bersembunyi.\n3. Lakukan di pagi hari agar daun cepat kering kembali."
+            }
+        ],
+        "gejala": [
+            "Tanaman_ditumbuhi_lapisan_lilin_putih",
+            "Terlihat_organisme_putih_kehijauan",
+            "Tunas_malformasi"
+        ]
+    },
+    "Lubang_gerekan_ujung_buah": {
+        "nama_penyakit": "Lubang gerekan ujung buah",
+        "pengendalian": [],
+        "gejala": [
+            "Tanaman_Uji_Coba"
+        ]
+    },
+    "Rebah_Batang": {
+        "nama_penyakit": "Rebah Batang",
+        "pengendalian": [
+            {
+                "nama": "Media semai dicampur Trichoderma sp.",
+                "deskripsi": "Metode perlindungan bibit dengan menginokulasi media tanam menggunakan jamur antagonis Trichoderma sp. Jamur ini berfungsi sebagai bio-sterilan yang menekan perkembangan patogen tular tanah (seperti Fusarium atau Rhizoctonia) melalui kompetisi nutrisi, ruang, serta pelepasan enzim penghancur dinding sel jamur penyakit.",
+                "langkah": "1. Campurkan biakan Trichoderma sp. dengan bahan organik (seperti kompos atau pupuk kandang) sebagai media pembawa. \n2. Campurkan media organik yang telah diperkaya tersebut ke dalam tanah media semai secara merata sebelum digunakan. \n3. Jaga kelembapan media dan diamkan selama 3-7 hari sebelum proses penyemaian agar jamur Trichoderma dapat berkolonisasi dan memproteksi media secara optimal."
+            },
+            {
+                "nama": "Menjarangkan persemaian",
+                "deskripsi": "Pengaturan jarak antar bibit di area pembibitan untuk memastikan setiap tanaman mendapatkan ruang udara dan cahaya yang cukup. Hal ini sangat efektif mencegah penularan penyakit rebah semai (damping-off) secara cepat.",
+                "langkah": "1. Atur kembali posisi polybag bibit dengan jarak yang lebih lebar jika pertumbuhan daun sudah mulai saling bersentuhan. \n2. Sortir dan pisahkan bibit yang menunjukkan gejala sakit dari kelompok bibit yang sehat. \n3. Pastikan penataan bibit memungkinkan aliran udara mengalir lancar di sela-sela barisan tanaman."
+            }
+        ],
+        "gejala": [
+            "Miselium_putih_di_sekitar_pangkal",
+            "Pangkal_batang_busuk",
+            "Pangkal_batang_mengering_berlekuk"
+        ]
+    },
+    "Penggerek_Buah_Kopi": {
+        "nama_penyakit": "Penggerek Buah Kopi",
+        "pengendalian": [
+            {
+                "nama": "Jamur Beauveria bassiana",
+                "deskripsi": "Cendawan entomopatogen berwarna putih yang menginfeksi serangga hama (seperti Penggerek Buah Kopi) melalui kulit (kutikula), menyebabkan serangga mati mengeras seperti mumi berjamur.",
+                "langkah": "1. Siapkan 2,5 kg biakan padat Beauveria bassiana (pada media jagung/beras).\n2. Remas-remas dalam air bersih, lalu saring untuk mengambil suspensi sporanya.\n3. Encerkan dalam 100 liter air, tambahkan perata/perekat secukupnya.\n4. Semprotkan merata pada buah dan ranting kopi.\n5. Lakukan penyemprotan pada sore hari saat kelembaban tinggi agar spora efektif tumbuh."
+            },
+            {
+                "nama": "Lelesan",
+                "deskripsi": "Pengendalian mekanis dengan memungut semua buah kopi yang jatuh ke tanah agar tidak menjadi tempat berkembang biak Penggerek Buah Kopi (PBKo).",
+                "langkah": "1. Bersihkan piringan di bawah pohon kopi dari gulma agar buah jatuh terlihat.\n2. Kumpulkan semua buah yang jatuh (baik hitam maupun merah).\n3. Kubur buah tersebut sedalam 30-50 cm atau rendam dalam air panas mendidih untuk membunuh larva PBKo."
+            },
+            {
+                "nama": "Parasitoid Cephalonomia stephanoderis",
+                "deskripsi": "Tawon kecil asal Afrika yang merupakan musuh alami utama Penggerek Buah Kopi (PBKo). Ia masuk ke lubang buah dan memangsa telur serta larva PBKo.",
+                "langkah": "1. Lakukan pembiakan massal menggunakan biji kopi yang terserang PBKo di laboratorium.\n2. Lepaskan tawon dewasa (imago) saat buah kopi mulai mengeras (stadia rentan serangan).\n3. Dosis pelepasan sekitar 500-1000 ekor per hektar, disebar merata."
+            },
+            {
+                "nama": "Pemangkasan rutin",
+                "deskripsi": "Membuang cabang yang tidak produktif (cabang cacing, cabang balik, wiwilan) untuk mengurangi kelembaban dan tempat persembunyian hama.",
+                "langkah": "1. Lakukan pangkas lepas panen dan pangkas pemeliharaan.\n2. Buang tunas air (wiwilan) yang tumbuh di batang utama.\n3. Atur bentuk tajuk agar sinar matahari bisa menembus ke bagian dalam pohon."
+            },
+            {
+                "nama": "Pemupukan seragam",
+                "deskripsi": "Pemberian nutrisi berimbang agar tanaman memiliki imunitas tubuh yang kuat terhadap serangan hama/penyakit.",
+                "langkah": "1. Berikan pupuk NPK dan Organik setahun 2 kali (awal dan akhir musim hujan).\n2. Buat parit melingkar di sekeliling tajuk pohon.\n3. Tabur pupuk dan tutup kembali dengan tanah."
+            },
+            {
+                "nama": "Penggunaan perangkap atraktan etanol",
+                "deskripsi": "Alat perangkap yang menggunakan bau alkohol (etanol) untuk menarik kumbang Penggerek Buah Kopi (PBKo) masuk dan terperangkap.",
+                "langkah": "1. Siapkan botol bekas air mineral, lubangi sisi-sisinya.\n2. Isi wadah kecil di dalamnya dengan campuran Etanol dan Methanol (perbandingan 1:1).\n3. Pasang di kebun dengan ketinggian 1,5 meter (pasang 15-20 perangkap per hektar)."
+            },
+            {
+                "nama": "Petik bubuk",
+                "deskripsi": "Memetik buah kopi yang terserang PBKo (berlubang) sesegera mungkin sebelum panen raya untuk mengurangi populasi hama generasi berikutnya.",
+                "langkah": "1. Periksa dompolan buah kopi secara rutin.\n2. Petik buah yang memiliki lubang di ujungnya.\n3. Kumpulkan dan rendam air panas, jangan dicampur dengan panen kopi sehat."
+            },
+            {
+                "nama": "Rampasan atau racutan",
+                "deskripsi": "Memanen HABIS semua buah kopi (merah, hijau, hitam) yang tersisa di pohon pada akhir musim panen untuk memutus siklus makanan hama PBKo.",
+                "langkah": "1. Lakukan setelah panen raya selesai.\n2. Petik semua sisa buah di pohon tanpa sisa.\n3. Pungut juga buah yang jatuh di tanah (Lelesan).\n4. Olah buah yang masih layak, musnahkan buah yang rusak."
+            }
+        ],
+        "gejala": [
+            "Biji_buah_berlubang_dan_menghitam",
+            "Kotoran_di_lubang_gerekan",
+            "Lubang_gerekan_ujung_buah",
+            "Terdapat_organisme_PBKo_di_dalam_buah"
+        ]
+    },
+    "Kutu_Hijau": {
+        "nama_penyakit": "Kutu Hijau",
+        "pengendalian": [
+            {
+                "nama": "Air rendaman tembakau",
+                "deskripsi": "Pestisida organik sederhana yang memanfaatkan nikotin dari tembakau sebagai racun kontak bagi serangga hama.",
+                "langkah": "1. Rendam 1 ons tembakau (bisa puntung rokok bekas) dalam 1 liter air selama 24 jam.\n2. Saring airnya agar tidak menyumbat sprayer.\n3. Tambahkan sedikit deterjen cair sebagai perekat.\n4. Semprotkan pada hama kutu-kutuan."
+            },
+            {
+                "nama": "Jamur Lecanicillium lecanii",
+                "deskripsi": "Jamur parasit yang sangat efektif mengendalikan hama bertubuh lunak seperti Kutu Hijau dan serangga skala dengan cara menembus tubuh inang dan menyerap cairannya.",
+                "langkah": "1. Larutkan biakan murni Lecanicillium sp. dengan dosis anjuran (biasanya 5-10 gram/liter air).\n2. Pastikan alat semprot bersih dari sisa fungisida kimia.\n3. Semprotkan langsung pada koloni kutu hijau di bawah daun atau pada ranting.\n4. Aplikasikan saat cuaca mendung atau sore hari untuk menjaga viabilitas jamur."
+            },
+            {
+                "nama": "Parasitoid Encarsia sp.",
+                "deskripsi": "Parasitoid mikroskopis yang menyerang Kutu Hijau dan Kutu Putih. Tubuh kutu yang terparasit akan berubah warna menjadi hitam atau cokelat keemasan.",
+                "langkah": "1. Perhatikan keberadaan \"mumi\" kutu (kutu mati yang mengeras) di daun.\n2. Jika ditemukan, biarkan mumi tersebut agar parasitoid dewasa keluar.\n3. Hindari penyemprotan insektisida pada daun yang memiliki populasi mumi tinggi."
+            },
+            {
+                "nama": "Pemangkasan rutin",
+                "deskripsi": "Membuang cabang yang tidak produktif (cabang cacing, cabang balik, wiwilan) untuk mengurangi kelembaban dan tempat persembunyian hama.",
+                "langkah": "1. Lakukan pangkas lepas panen dan pangkas pemeliharaan.\n2. Buang tunas air (wiwilan) yang tumbuh di batang utama.\n3. Atur bentuk tajuk agar sinar matahari bisa menembus ke bagian dalam pohon."
+            },
+            {
+                "nama": "Pengaturan naungan",
+                "deskripsi": "Manajemen pohon pelindung untuk menciptakan mikroklimat yang ideal bagi kopi tetapi tidak ideal bagi jamur atau hama.",
+                "langkah": "1. Tanam pohon penaung tetap (Lamtoro/Sengon).\n2. Pangkas penaung jika tajuk kopi sudah saling menutupi atau saat curah hujan tinggi.\n3. Pertahankan intensitas penyinaran 50-70%."
+            },
+            {
+                "nama": "Predator Azya lutiepes",
+                "deskripsi": "Kumbang koksi (Ladybeetle) predator yang sangat rakus memangsa Kutu Hijau (Coccus viridis) baik fase larva maupun dewasa.",
+                "langkah": "1. Kenali bentuk kumbang ini (bulat, berwarna gelap/abu-abu berbulu halus).\n2. Pindahkan kumbang secara manual ke pohon yang terserang parah jika populasinya tidak merata.\n3. Jangan semprot insektisida jika terlihat banyak larva kumbang (bentuk seperti ulat kecil berbulu putih) di koloni kutu."
+            }
+        ],
+        "gejala": [
+            "Daun_menguning",
+            "Organisme_oval_hijau_pada_tanaman",
+            "Semut_rangrang_atau_hitam_di_daun",
+            "Tanaman_ditumbuhi_jamur_embun_jelaga"
+        ]
+    },
+    "Penggerek_Cabang_dan_Ranting": {
+        "nama_penyakit": "Penggerek Cabang dan Ranting",
+        "pengendalian": [
+            {
+                "nama": "Insektisida BIOTRIS",
+                "deskripsi": "Produk bio-insektisida komersial (biasanya berbasis Beauveria bassiana atau ekstrak nabati) yang diformulasikan khusus untuk hama PBKo.",
+                "langkah": "1. Baca label kemasan untuk dosis yang tepat (biasanya 5-10 ml/liter).\n2. Larutkan dalam air bersih.\n3. Semprotkan pada buah kopi secara merata.\n4. Gunakan saat populasi hama mulai meningkat."
+            },
+            {
+                "nama": "Jamur Beauveria bassiana",
+                "deskripsi": "Cendawan entomopatogen berwarna putih yang menginfeksi serangga hama (seperti Penggerek Buah Kopi) melalui kulit (kutikula), menyebabkan serangga mati mengeras seperti mumi berjamur.",
+                "langkah": "1. Siapkan 2,5 kg biakan padat Beauveria bassiana (pada media jagung/beras).\n2. Remas-remas dalam air bersih, lalu saring untuk mengambil suspensi sporanya.\n3. Encerkan dalam 100 liter air, tambahkan perata/perekat secukupnya.\n4. Semprotkan merata pada buah dan ranting kopi.\n5. Lakukan penyemprotan pada sore hari saat kelembaban tinggi agar spora efektif tumbuh."
+            },
+            {
+                "nama": "Pemotongan dan pembakaran bagian terserang",
+                "deskripsi": "Sanitasi total dengan memotong bagian sakit dan segera membakarnya untuk memusnahkan sumber penyakit (spora jamur atau telur hama).",
+                "langkah": "1.Potong cabang/ranting yang terserang hama penggerek atau jamur upas.\n2. Kumpulkan di tempat lapang yang aman.\n3. Bakar hingga habis menjadi abu."
+            },
+            {
+                "nama": "Perangkap kumbang betina",
+                "deskripsi": "Perangkap khusus (biasanya berwarna merah atau dilengkapi feromon) untuk menangkap kumbang penggerek betina yang aktif mencari buah untuk bertelur.",
+                "langkah": "1. Pasang perangkap Brocap atau botol yang dicat merah.\n2. Isi air sabun di bagian bawah botol sebagai penampung.\n3. Cek dan bersihkan perangkap setiap minggu dari bangkai kumbang."
+            }
+        ],
+        "gejala": [
+            "Batas_tegas_antara_batang_kering_dan_segar",
+            "Daun_bibit_kopi_mengering",
+            "Lubang_di_dalam_ranting",
+            "Tanaman_mengering"
+        ]
+    },
+    "Kutu_Putih": {
+        "nama_penyakit": "Kutu Putih",
+        "pengendalian": [
+            {
+                "nama": "Jamur Empusa fresenii",
+                "deskripsi": "Jamur entomopatogen yang menginfeksi tubuh kutu putih melalui spora. Jamur ini menyerap cairan tubuh inang hingga mati kaku dan biasanya mengubah warna kutu menjadi abu-abu kecokelatan akibat massa spora.",
+                "langkah": "1. Pantau populasi kutu putih terutama pada awal musim hujan saat kelembapan mendukung penyebaran jamur. \n2. Hindari penggunaan fungisida kimia yang dapat menghambat pertumbuhan jamur alami di lapangan. \n3. Pindahkan bagian tanaman yang berisi kutu terinfeksi ke koloni yang masih sehat untuk mempercepat penularan."
+            },
+            {
+                "nama": "Parasitoid Anagyrus greenii",
+                "deskripsi": "Tawon kecil yang bertindak sebagai endoparasitoid dengan menyuntikkan telur ke tubuh kutu putih. Larva yang menetas akan memakan jaringan internal inang hingga kutu mati dan mengeras menjadi mumi cokelat.",
+                "langkah": "1. Konservasi tawon dewasa dengan menghindari insektisida spektrum luas yang dapat membunuh musuh alami. \n2. Tanam tanaman refugia berbunga di sekitar kebun sebagai sumber pakan (nektar) bagi tawon dewasa.\n3. Biarkan mumi kutu tetap berada di pohon agar generasi baru parasitoid dapat muncul dan menyebar."
+            },
+            {
+                "nama": "Parasitoid Leptomastik trilongifasciatus",
+                "deskripsi": "Tawon parasitoid spesifik yang menyerang hama kutu putih, terutama jenis Ferrisia virgata. Tawon betina meletakkan telur di dalam tubuh kutu, lalu larva yang menetas akan memakan organ dalam inang hingga kutu mati dan menjadi mumi yang kaku.",
+                "langkah": "1. Lakukan konservasi populasi dengan menjaga keberadaan tanaman berbunga sebagai sumber pakan tambahan tawon dewasa. \n2. Kurangi penggunaan insektisida kimia agar siklus hidup parasitoid tidak terputus. \n3. Identifikasi mumi kutu di lapangan dan hindari pemangkasan pada bagian tanaman yang mengandung calon parasitoid baru."
+            },
+            {
+                "nama": "Pengaturan naungan",
+                "deskripsi": "Manajemen pohon pelindung untuk menciptakan mikroklimat yang ideal bagi kopi tetapi tidak ideal bagi jamur atau hama.",
+                "langkah": "1. Tanam pohon penaung tetap (Lamtoro/Sengon).\n2. Pangkas penaung jika tajuk kopi sudah saling menutupi atau saat curah hujan tinggi.\n3. Pertahankan intensitas penyinaran 50-70%."
+            },
+            {
+                "nama": "Penggunaan insektisida Imidakloprid",
+                "deskripsi": "Insektisida sistemik yang bekerja sebagai racun saraf bagi serangga penghisap seperti kutu putih. Bahan aktif ini diserap oleh jaringan tanaman dan akan meracuni hama saat mereka menghisap cairan tanaman.",
+                "langkah": "1. Larutkan Imidakloprid sesuai dosis anjuran pada label. \n2. Semprotkan secara merata pada bagian tanaman yang terserang atau melalui metode penyiraman akar (drenching). \n3. Lakukan aplikasi pada pagi atau sore hari untuk efektivitas maksimal."
+            },
+            {
+                "nama": "Penggunaan insektisida Spirotetramat",
+                "deskripsi": "Insektisida sistemik dua arah yang unik karena dapat bergerak ke atas (akropetal) dan ke bawah (basipetal) di dalam tanaman. Sangat efektif untuk mengendalikan hama tersembunyi seperti kutu putih dengan cara menghambat biosintesis lipid.",
+                "langkah": "1. Campurkan Spirotetramat dengan air sesuai konsentrasi yang disarankan. \n2. Semprotkan pada seluruh tajuk tanaman kopi. \n3. Gunakan saat tanaman dalam fase pertumbuhan aktif (flush) agar distribusi bahan aktif ke seluruh bagian tanaman lebih optimal."
+            },
+            {
+                "nama": "Predator Brumus suturalis",
+                "deskripsi": "Kumbang kecil (ladybird beetle) yang merupakan predator generalis bagi berbagai jenis kutu-kutuan. Baik fase larva maupun dewasa aktif berburu dan memangsa koloni kutu putih dengan cara menghisap cairan tubuh atau memakannya langsung.",
+                "langkah": "1. Kelola ekosistem kebun agar tetap lembap dan teduh guna mendukung habitat alami kumbang predator. \n2. Hindari penyemprotan pestisida spektrum luas yang dapat mematikan predator secara massal. \n3. Pastikan tersedianya tanaman penutup tanah sebagai tempat berlindung kumbang saat populasi hama sedang rendah."
+            },
+            {
+                "nama": "Predator Cryptolaemus montrouzieri",
+                "deskripsi": "Dikenal sebagai 'Mealybug Destroyer'. Larva predator ini memiliki penampilan unik karena ditutupi lapisan lilin putih yang menyerupai kutu putih (mimikri) untuk mengelabuhi semut pelindung kutu, sementara mereka sendiri sangat rakus memangsa kutu putih.",
+                "langkah": "1. Lakukan pelepasan (augmentasi) predator pada area yang terserang berat oleh kutu putih. \n2. Jangan mematikan larva yang terlihat seperti kutu putih besar namun bergerak lebih aktif, karena itu adalah predator. \n3. Hindari penggunaan insektisida sisa (residual) yang lama agar predator dapat terus berkembang biak di pohon."
+            },
+            {
+                "nama": "Predator Nephus roepkei",
+                "deskripsi": "Kumbang predator berukuran sangat kecil yang sangat efektif mengendalikan kutu putih pada tanaman kopi. Predator ini mampu masuk ke sela-sela dompolan buah kopi yang rapat untuk mencari dan memangsa koloni kutu putih yang tersembunyi.",
+                "langkah": "1. Jaga keberagaman hayati di sekitar kebun kopi untuk menyediakan mangsa alternatif bagi predator saat musim paceklik. \n2. Lakukan aplikasi pestisida hanya jika populasi hama sudah melampaui ambang batas ekonomi dengan metode selektif. \n3. Pantau keberadaan larva Nephus di antara dompolan buah sebagai indikator kontrol hayati alami sedang bekerja."
+            },
+            {
+                "nama": "Predator Scymnus apicivlavus",
+                "deskripsi": "Predator kecil dari famili Coccinellidae yang aktif memangsa berbagai stadium kutu putih. Kumbang ini memiliki daya jelajah yang tinggi di tajuk pohon kopi dan sangat efisien dalam menekan ledakan populasi hama di awal musim.",
+                "langkah": "1. Tanam tanaman refugia di pinggir lahan untuk menyediakan nektar bagi kumbang dewasa agar mereka tetap tinggal di area kebun. \n2. Lakukan pengendalian semut (seperti semut rangrang atau hitam) yang sering melindungi kutu putih dari serangan predator Scymnus. \n3. Biarkan koloni kutu yang sudah ada predatornya tetap di pohon agar siklus pengendalian alami berlanjut."
+            }
+        ],
+        "gejala": [
+            "Buah_keriput_atau_kerdil",
+            "Lapisan_lilin_putih_di_bunga_atau_buah_kopi",
+            "Organisme_di_kumpulan_bunga_dan_buah_kopi"
+        ]
+    },
+    "Bercak_Daun": {
+        "nama_penyakit": "Bercak Daun",
+        "pengendalian": [
+            {
+                "nama": "Fungisida berbahan aktif mancozeb",
+                "deskripsi": "Fungisida kontak berspektrum luas untuk mengendalikan jamur patogen seperti Cercospora (Bercak Daun) dengan membentuk lapisan pelindung pada daun.",
+                "langkah": "1. Larutkan fungisida mancozeb (2-3 gram/liter air).\n2. Semprotkan pada seluruh permukaan daun, terutama bagian bawah.\n3. Ulangi seminggu sekali saat serangan tinggi, hentikan 2 minggu sebelum panen."
+            },
+            {
+                "nama": "Mengurangi penyiraman",
+                "deskripsi": "Modulasi kelembapan lingkungan mikro tanah dan tanaman untuk menghambat perkembangan patogen, seperti jamur dan bakteri, yang membutuhkan kondisi air melimpah untuk berkembang biak dan menyebar.",
+                "langkah": "1. Sesuaikan frekuensi penyiraman dengan kondisi cuaca dan tingkat kelembapan tanah. \n2. Perbaiki drainase lahan agar air tidak menggenang di sekitar pangkal batang tanaman. \n3. Hentikan penyiraman sementara jika ditemukan gejala penyakit yang dipicu oleh kelembapan tinggi di area persemaian."
+            },
+            {
+                "nama": "Menjarangkan atap penaung",
+                "deskripsi": "Pengaturan intensitas cahaya matahari dan sirkulasi udara di area perkebunan. Dengan mengurangi kerimbunan pohon pelindung, kelembapan udara di sekitar tajuk tanaman kopi akan menurun sehingga menghambat infeksi jamur daun.",
+                "langkah": "1. Identifikasi cabang pohon penaung yang sudah terlalu rapat dan menghalangi sinar matahari. \n2. Lakukan pemangkasan selektif pada pohon penaung untuk meningkatkan penetrasi cahaya hingga 30-50%. \n3. Lakukan pemangkasan secara periodik, terutama menjelang musim hujan."
+            },
+            {
+                "nama": "Pemotongan dan pembakaran bagian terserang",
+                "deskripsi": "Sanitasi total dengan memotong bagian sakit dan segera membakarnya untuk memusnahkan sumber penyakit (spora jamur atau telur hama).",
+                "langkah": "1.Potong cabang/ranting yang terserang hama penggerek atau jamur upas.\n2. Kumpulkan di tempat lapang yang aman.\n3. Bakar hingga habis menjadi abu."
+            }
+        ],
+        "gejala": [
+            "Bercak_coklat_dengan_cincin_kuning_di_daun",
+            "Kulit_buah_berwarna_coklat_dan_mengeras",
+            "Kulit_buah_sulit_dikupas"
+        ]
+    },
+    "Penggerek_Batang_Merah": {
+        "nama_penyakit": "Penggerek Batang Merah",
+        "pengendalian": [
+            {
+                "nama": "Injeksi lubang gerek dengan Carbaryl",
+                "deskripsi": "Metode pengendalian langsung dengan memasukkan insektisida berbahan aktif Carbaryl ke dalam lubang gerekan untuk membunuh larva penggerek batang atau buah yang berada di dalam jaringan kayu.",
+                "langkah": "1. Identifikasi lubang gerekan yang masih aktif (biasanya terdapat sisa kotoran segar).\n2. Suntikkan larutan Carbaryl sesuai dosis ke dalam lubang tersebut. \n3. Tutup lubang dengan tanah liat atau lilin untuk memastikan uap insektisida bekerja maksimal."
+            },
+            {
+                "nama": "Parasitoid Bracon zeuzerae",
+                "deskripsi": "Parasitoid larva yang spesifik menyerang Penggerek Batang Merah (Zeuzera coffeae). Tawon ini menyuntikkan telur ke dalam tubuh ulat di dalam batang.",
+                "langkah": "1. Identifikasi lubang gerekan aktif pada batang kopi.\n2. Lepaskan imago Bracon zeuzerae di sekitar pohon yang terserang.\n3. Jaga keberadaan pohon penaung karena parasitoid menyukai lingkungan yang teduh."
+            },
+            {
+                "nama": "Parasitoid Carcelia",
+                "deskripsi": "Lalat parasitoid (famili Tachinidae) yang meletakkan telurnya pada tubuh larva hama. Larva lalat akan menetas dan memakan inangnya dari dalam.",
+                "langkah": "1. Kumpulkan pupa hama yang terparasit dari kebun (biasanya warnanya berbeda/gelap).\n2. Letakkan di wadah penetasan di area kebun agar lalat parasitoid menetas dan mencari inang baru.\n3. Kurangi penggunaan insektisida kimia yang keras."
+            },
+            {
+                "nama": "Parasitoid Isosturmia chatterjeena",
+                "deskripsi": "Parasitoid larva yang membantu menekan populasi penggerek batang dan ulat pemakan daun secara alami di pertanaman kopi.",
+                "langkah": "1. Lakukan konservasi lingkungan kebun dengan sistem polikultur terbatas.\n2. Hindari pembakaran serasah di bawah pohon karena bisa membunuh pupa parasitoid yang sedang berdiapause."
+            },
+            {
+                "nama": "Pemusnahan bagian terserang",
+                "deskripsi": "Menghancurkan bagian tanaman yang menjadi sarang hama.",
+                "langkah": "1. Potong batang yang layu atau kering akibat gerekan.\n2. Belah batang tersebut untuk mematikan larva di dalamnya.\n3. Kubur atau bakar potongan batang tersebut."
+            },
+            {
+                "nama": "Perangkap lampu di malam hari",
+                "deskripsi": "Menggunakan cahaya lampu di malam hari untuk menarik ngengat (imago) hama penggerek batang atau ulat pemakan daun.",
+                "langkah": "1. Pasang lampu bohlam/LED terang di tengah kebun.\n2. Letakkan nampan berisi air sabun/minyak di bawah lampu.\n3. Nyalakan lampu mulai senja hingga pagi hari. Hama akan jatuh ke nampan."
+            }
+        ],
+        "gejala": [
+            "Batang_mengering",
+            "Daun_layu",
+            "Kotoran_serangga_di_dalam_batang",
+            "Serbuk_gerekan_di_bawah_pohon"
+        ]
+    }
+}
