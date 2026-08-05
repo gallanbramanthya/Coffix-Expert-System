@@ -219,13 +219,13 @@ def group_controls_logic(controls):
     list_nabati = ["Air rendaman tembakau", "Ekstrak biji atau daun mimba", "Insektisida BIOTRIS"]
     list_sterilisasi = ["Media semai dicampur Trichoderma sp.", "Media semai dicampur Trichoderma sp"]
 
-    groups = {"🐞 Pengendalian Biologis": [], "✂️ Pengendalian Fisik": [], "🧬 Pengendalian Genetik": [], "🧪 Pengendalian Kimiawi": [], "🚜 Pengendalian Kultural": [], "⚙️ Pengendalian Mekanis": [], "🌿 Pengendalian Nabati": [], "🔥 Pengendalian Sterilisasi": [], "🔍 Lainnya": []}
+    groups = {"🐞 Pengendalian Biologis": [], "✂️ Pengendalian Fisik": [], "🧬 Pencegahan Genetik": [], "🧪 Pengendalian Kimiawi": [], "🚜 Pengendalian Kultural": [], "⚙️ Pengendalian Mekanis": [], "🌿 Pengendalian Nabati": [], "🔥 Pengendalian Sterilisasi": [], "🔍 Lainnya": []}
 
     for c in controls:
         name = c['nama']
         if any(b in name for b in list_biologi): groups["🐞 Pengendalian Biologis"].append(c)
         elif any(f in name for f in list_fisik): groups["✂️ Pengendalian Fisik"].append(c)
-        elif any(g in name for g in list_genetik): groups["🧬 Pengendalian Genetik"].append(c)
+        elif any(g in name for g in list_genetik): groups["🧬 Pencegahan Genetik"].append(c)
         elif any(k in name for k in list_kimia): groups["🧪 Pengendalian Kimiawi"].append(c)
         elif any(ku in name for ku in list_kultural): groups["🚜 Pengendalian Kultural"].append(c)
         elif any(m in name for m in list_mekanis): groups["⚙️ Pengendalian Mekanis"].append(c)
@@ -293,9 +293,34 @@ if selected_menu == "Beranda":
 # 🩺 HALAMAN: DIAGNOSIS (DENGAN PERHITUNGAN & RANKING)
 # ==============================================================================
 elif selected_menu == "Diagnosis":
-    st.markdown("<div class='page-title'>Diagnosis Penyakit</div>", unsafe_allow_html=True)
+    st.markdown("<div class='page-title'>Diagnosis Hama & Penyakit</div>", unsafe_allow_html=True)
     st.write("Silakan pilih gejala yang terlihat pada tanaman kopi Anda.")
     
+    # ==================================================
+    # REVISI PENGUJI 1: TUTORIAL SINGKAT DENGAN DEFINISI 
+    # ==================================================
+    with st.container(border=True):
+        st.markdown("""
+            <div style="background-color: #F6FAF7; border-left: 5px solid #2F5D50; padding: 18px; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+                <h4 style="margin: 0 0 12px 0; color: #1F3D2B; font-weight: 800; font-size: 1.1rem;">💡 Panduan Singkat Penggunaan Aplikasi</h4>
+                <ol style="margin: 0; padding-left: 20px; color: #2F5D50; font-size: 0.92rem; line-height: 1.6; text-align: justify;">
+                    <li style="margin-bottom: 8px;">Amati kondisi fisik tanaman kopi Anda secara menyeluruh (Daun, Batang, Ranting, Buah, atau Akar).</li>
+                    <li style="margin-bottom: 8px;">Centang kotak pada gejala-gejala visual yang <b>sesuai dengan kondisi nyata</b> di lapangan.</li>
+                    <li style="margin-bottom: 8px;">
+                        Setelah mencentang gejala, tentukan <b>Tingkat Keyakinan Anda</b> dengan mengacu pada definisi berikut:
+                        <ul style="margin: 8px 0; padding-left: 20px; color: #4E342E; list-style-type: disc;">
+                            <li style="margin-bottom: 5px;"><b>Sangat Yakin (1.0):</b> Kepastian Mutlak <i>(Definite Belief)</i>. Seluruh ciri visual khas gejala terlihat sempurna.</li>
+                            <li style="margin-bottom: 5px;"><b>Yakin (0.8):</b> Bukti Kuat <i>(Strong Evidence)</i>. Gejala terlihat jelas dan dominan, namun secara psikologis masih ada keraguan.</li>
+                            <li style="margin-bottom: 5px;"><b>Sedang (0.6):</b> Bukti Menengah <i>(Moderate Evidence)</i>. Gejala terlihat kasat mata tapi terbatas .</li>
+                            <li style="margin-bottom: 5px;"><b>Tidak Yakin (0.4):</b> Bukti Lemah <i>(Weak Evidence)</i>. Tanda fisik baru berupa indikasi awal yang masih samar di permukaan organ tanaman.</li>
+                            <li style="margin-bottom: 5px;"><b>Sangat Tidak Yakin (0.2):</b> Bukti Minimal <i>(Minimal Evidence)</i>. Gejala hampir tidak terlihat, namun terdeteksi sedikit anomali minor pada tanaman kopi.</li>
+                        </ul>
+                    </li>
+                    <li>Klik tombol <b>🔬 ANALISA HASIL DIAGNOSIS</b> di bagian paling bawah untuk melihat peringkat hasil diagnosis dan langkah pencegahan/pengendaliannya.</li>
+                </ol>
+            </div>
+        """, unsafe_allow_html=True)
+
     # CSS untuk form diagnosis
     st.markdown("""
         <style>
@@ -322,8 +347,15 @@ elif selected_menu == "Diagnosis":
                         unique_checkbox_key = f"diag_{group_name}_{item['id']}"
                         is_checked = st.checkbox(item['label'], key=unique_checkbox_key)
                         
+                        # ==========================================================
+                        # REVISI PAKAR & PENGUJI 2: DESKRIPSI BAHASA LAPANGAN GEJALA
+                        # ==========================================================
+                        if item['id'] == "Celah_memanjang_pada_pangkal_batang":
+                            st.markdown("<div style='margin-top: -12px; margin-bottom: 10px; margin-left: 28px; font-size: 0.85rem; color: #7F8C8D; font-style: italic; line-height: 1.3;'><b>Celah</b>: Kulit batang kopi di bagian bawah (dekat tanah) terlihat retak, pecah-pecah, merekah, atau terbelah secara vertikal.</div>", unsafe_allow_html=True)
+                        # ==========================================================
+                        
                         if is_checked:
-                            st.markdown("<div style='margin-top: -15px; margin-bottom: 5px; font-weight: 800; color: #4E342E; font-size: 0.95rem;'>Pilih Tingkat Keyakinan Anda :</div>", unsafe_allow_html=True)
+                            st.markdown("<div style='margin-top: -5px; margin-bottom: 5px; font-weight: 800; color: #4E342E; font-size: 0.95rem;'>Pilih Tingkat Keyakinan Anda :</div>", unsafe_allow_html=True)
                             cf_pilihan = st.selectbox("", list(CF_USER_OPTIONS.keys()), key=f"cf_{group_name}_{item['id']}", label_visibility="collapsed")
                             user_selections[item['id']] = CF_USER_OPTIONS[cf_pilihan]
         
@@ -338,12 +370,15 @@ elif selected_menu == "Diagnosis":
                     time.sleep(0.5)
                     hasil = logic.run_diagnosis(onto, user_selections)
                 
-                st.markdown("<h3 style='color:#1C1C1C; margin-top:30px; margin-bottom:15px;'>📋 Hasil Analisa Peringkat</h3>", unsafe_allow_html=True)
+                st.markdown("<h3 style='color:#1C1C1C; margin-top:30px; margin-bottom:15px;'>📋 Hasil Diagnosis</h3>", unsafe_allow_html=True)
                 
+                # ==============================================================================
+                # 📋 PROSES MERENDER HASIL DIAGNOSIS (DENGAN KONDISI PERINGKAT/RANKING)
+                # ==============================================================================
                 if not hasil: 
                     st.error("❌ Gejala yang Anda pilih tidak cocok dengan pola penyakit manapun.")
                 else:
-                    # Looping untuk menampilkan SEMUA hasil diagnosis (Ranking)
+                    # Looping untuk menampilkan semua hasil diagnosis (Ranking)
                     for i, res in enumerate(hasil):
                         rank = i + 1
                         cf_percentage = round(res['cf_score'] * 100, 2)
@@ -360,30 +395,43 @@ elif selected_menu == "Diagnosis":
                             </div>
                         """, unsafe_allow_html=True)
 
-                        # Menampilkan Rekomendasi Pengendalian Tiap Penyakit
-                        st.markdown(f"""<div style='display:flex; align-items:center; gap:10px; margin-bottom:15px; margin-top:10px;'><span style='font-size:1.3rem;'>🛠️</span><span style='font-weight:800; font-size:1.1rem; color:#4E342E;'>Rekomendasi Pengendalian untuk {res['penyakit']}</span></div>""", unsafe_allow_html=True)
-                        
-                        if res['pengendalian']:
-                            grouped_sols = group_controls_logic(res['pengendalian'])
-                            for g_name, sols in grouped_sols.items():
-                                if sols:
-                                    with st.container(border=True):
-                                        st.markdown(f"""<div style='background-color: #4E342E; color: white; padding: 8px 12px; border-radius: 5px; font-weight: bold; margin-bottom: 15px; font-size: 0.9rem; text-transform: uppercase; display: inline-block;'>{g_name}</div>""", unsafe_allow_html=True)
-                                        for sol in sols:
-                                            with st.container(border=True):
-                                                icon = get_icon_for_method(g_name, sol['nama'])
-                                                st.markdown(f"""<div style='background-color: #EFEBE9; padding: 15px; border-radius: 8px; border-left: 5px solid #8D6E63; margin-bottom: 10px;'><div style='color: #3E2723; font-weight: 700; font-size: 1.05rem; display: flex; align-items: center; gap: 10px; margin-bottom: 8px;'><span style='font-size: 1.2rem;'>{icon}</span> {sol['nama']}</div><div style='font-size: 0.9rem; color: #5D4037; line-height: 1.5; text-align: justify;'>{sol['deskripsi']}</div></div>""", unsafe_allow_html=True)
-                                                langkah_pengendalian = format_steps_html_coklat(sol['langkah'])
-                                                with st.expander(f"📝 Lihat Langkah: {sol['nama']}"):
-                                                    st.markdown(f"""<div style="background-color: #EFEBE9; padding: 15px; border-radius: 6px; margin-top: 10px; margin-bottom: 10px; border-left: 5px solid #5D4037; box-shadow: 0 1px 3px rgba(0,0,0,0.1); color: #4E342E;">{langkah_pengendalian}</div>""", unsafe_allow_html=True)
-                        else:
-                            st.info(f"Belum ada data pengendalian spesifik untuk {res['penyakit']}.")
+                        # ==========================================================
+                        # FUNGSI INTERN: MENAMPILKAN KONTEN REKOMENDASI PENGENDALIAN
+                        # ==========================================================
+                        def render_rekomendasi_konten(penyakit_name, pengendalian_list):
+                            st.markdown(f"""<div style='display:flex; align-items:center; gap:10px; margin-bottom:15px; margin-top:10px;'><span style='font-size:1.3rem;'>🛠️</span><span style='font-weight:800; font-size:1.1rem; color:#4E342E;'>Rekomendasi Penanganan untuk {penyakit_name}</span></div>""", unsafe_allow_html=True)
+                            
+                            if pengendalian_list:
+                                grouped_sols = group_controls_logic(pengendalian_list)
+                                for g_name, sols in grouped_sols.items():
+                                    if sols:
+                                        with st.container(border=True):
+                                            st.markdown(f"""<div style='background-color: #4E342E; color: white; padding: 8px 12px; border-radius: 5px; font-weight: bold; margin-bottom: 15px; font-size: 0.9rem; text-transform: uppercase; display: inline-block;'>{g_name}</div>""", unsafe_allow_html=True)
+                                            for sol in sols:
+                                                with st.container(border=True):
+                                                    icon = get_icon_for_method(g_name, sol['nama'])
+                                                    st.markdown(f"""<div style='background-color: #EFEBE9; padding: 15px; border-radius: 8px; border-left: 5px solid #8D6E63; margin-bottom: 10px;'><div style='color: #3E2723; font-weight: 700; font-size: 1.05rem; display: flex; align-items: center; gap: 10px; margin-bottom: 8px;'><span style='font-size: 1.2rem;'>{icon}</span> {sol['nama']}</div><div style='font-size: 0.9rem; color: #5D4037; line-height: 1.5; text-align: justify;'>{sol['deskripsi']}</div></div>""", unsafe_allow_html=True)
+                                                    langkah_pengendalian = format_steps_html_coklat(sol['langkah'])
+                                                    
+                                                    # Logika dinamis untuk judul langkah berdasarkan revisi Penguji 2
+                                                    judul_dropdown_diag = f"📝 Lihat Langkah Pencegahan: {sol['nama']}" if "Pencegahan" in g_name else f"📝 Lihat Langkah: {sol['nama']}"
+                                                    
+                                                    with st.expander(judul_dropdown_diag):
+                                                        st.markdown(f"""<div style="background-color: #EFEBE9; padding: 15px; border-radius: 6px; margin-top: 10px; margin-bottom: 10px; border-left: 5px solid #5D4037; box-shadow: 0 1px 3px rgba(0,0,0,0.1); color: #4E342E;">{langkah_pengendalian}</div>""", unsafe_allow_html=True)
+                            else:
+                                st.info(f"Belum ada data penanganan spesifik untuk {penyakit_name}.")
+
+                        # ================================================================
+                        # REVISI PENGUJI 1: HANYA PERINGKAT 1 YANG MENAMPILKAN REKOMENDASI
+                        # ================================================================
+                        if rank == 1:
+                            render_rekomendasi_konten(res['penyakit'], res['pengendalian'])
                         
                         # Garis pemisah antar ranking
                         st.markdown("<hr style='margin: 40px 0; border: 0; border-top: 2px dashed #D7CCC8;'>", unsafe_allow_html=True)
 
 # ==============================================================================
-# 🛡️ HALAMAN: DAFTAR PENGENDALIAN
+# 🛡️ HALAMAN: DAFTAR PENGENDALIAN (SUDAH DIPERBARUI)
 # ==============================================================================
 elif selected_menu == "Daftar Pengendalian":
     st.markdown("<div class='page-title'>Metode Pengendalian</div>", unsafe_allow_html=True)
@@ -403,5 +451,12 @@ elif selected_menu == "Daftar Pengendalian":
                             st.markdown(f"<div class='control-card-title'>{icon} {item['nama']}</div>", unsafe_allow_html=True)
                             st.markdown(f"<div class='control-card-desc'>{item['deskripsi']}</div>", unsafe_allow_html=True)
                             langkah_rapi = format_steps_plain(item['langkah'])
-                            with st.expander("📝 Lihat Langkah Pengendalian"): st.info(langkah_rapi)
+                            
+                            # =============================================================================
+                            # REVISI PAKAR & PENGUJI 2: "PENGENDALIAN GENETIK" DIGANTI "PENCEGAHAN GENETIK"
+                            # =============================================================================
+                            judul_dropdown = "📝 Lihat Langkah Pencegahan" if "Pencegahan" in group_name else "📝 Lihat Langkah Pengendalian"
+                            
+                            with st.expander(judul_dropdown): 
+                                st.info(langkah_rapi)
     else: st.info("Data pengendalian tidak ditemukan.")
